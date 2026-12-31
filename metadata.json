@@ -1,0 +1,6 @@
+{
+  "name": "OTP Liaison",
+  "description": "Lightweight pure-black AMOLED smart OTP extractor and clipboard liaison with 20-second heads-up code display.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

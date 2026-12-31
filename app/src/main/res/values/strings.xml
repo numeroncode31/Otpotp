@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">OTP Liaison</string>
+    <string name="app_subtitle">AMOLED SMS OTP Parser &amp; Clipboard Liaison</string>
+
+    <!-- Notification channel -->
+    <string name="channel_otp_name">Extracted OTP Codes</string>
+    <string name="channel_otp_description">Displays a temporary heads-up banner with the extracted code and a Copy Again button for restricted numeric keypads.</string>
+    <string name="action_copy_again">Copy Again</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="notif_title_format">OTP: %1$s</string>
+    <string name="notif_body_format">Copied via %1$s • Auto-clears in %2$ds</string>
+    <string name="toast_copied_otp">Copied OTP: %1$s</string>
+    <string name="toast_no_otp_found">No valid OTP code matched</string>
+    <string name="toast_clipboard_empty">Clipboard is empty</string>
+
+    <!-- Section titles -->
+    <string name="section_readiness">Status &amp; Readiness</string>
+    <string name="section_controls">Clipboard &amp; Alert Controls</string>
+    <string name="section_sandbox">Test Sandbox &amp; Quick Extract</string>
+    <string name="section_history">Recent History</string>
+
+    <!-- Readiness items -->
+    <string name="status_notifications_title">Heads-Up Notifications</string>
+    <string name="status_notifications_granted">Allowed · 20s banner &amp; Copy Again ready</string>
+    <string name="status_notifications_denied">Denied · Needed for numeric keypad banner</string>
+    <string name="action_allow">Allow</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="status_battery_title">One UI Battery Mode</string>
+    <string name="status_battery_unrestricted">Unrestricted · Reliable background actions</string>
+    <string name="status_battery_optimized">Optimized · Set Unrestricted in One UI 9</string>
+
+    <string name="status_share_title">Share &amp; Select Text Liaison</string>
+    <string name="status_share_ready">Active · Tap Share or highlight text in Messages</string>
+
+    <string name="status_sms_mode_title">Direct SMS &amp; Auto-Clear</string>
+    <string name="status_listener_enabled">Notification Access enabled · Listening for SMS apps</string>
+    <string name="status_listener_disabled">Notification Access off · Enable in Settings after sideloading</string>
+    <string name="listener_service_label">OTP Liaison SMS Listener</string>
+
+    <string name="channel_guard_name">OTP Liaison Guard</string>
+    <string name="channel_guard_description">Silent foreground notification that keeps SMS inbox monitoring awake on One UI 9.</string>
+    <string name="keepalive_notif_title">OTP Liaison Guard</string>
+    <string name="keepalive_notif_body">Monitoring incoming SMS OTPs locally</string>
+    <string name="status_keepalive_title">Keep-Alive Service</string>
+    <string name="status_keepalive_active">Active · SmsInboxObserver awake on One UI 9</string>
+    <string name="status_keepalive_waiting">Waiting · Grant SMS &amp; notification permissions</string>
+    <string name="status_keepalive_paused">Off · Toggle on to prevent One UI 9 sleep</string>
+
+    <!-- Controls -->
+    <string name="toggle_sensitive_title">Mark clipboard as sensitive</string>
+    <string name="toggle_sensitive_desc">OFF by default (EXTRA_IS_SENSITIVE off) so Samsung Keyboard, Gboard, and long-press Paste work in 1–9 numeric keypads.</string>
+    <string name="toggle_shortcode_title">Ignore short-code numbers in body</string>
+    <string name="toggle_shortcode_desc">Strips matching sender short codes before extracting codes so numbers like 89652 or 899000 are never copied.</string>
+    <string name="toggle_headsup_title">Heads-up OTP banner</string>
+    <string name="toggle_headsup_desc">Shows the large extracted code above restricted numeric keypads with a Copy Again button and auto-timeout.</string>
+    <string name="timeout_label">Banner auto-timeout</string>
+
+    <!-- Sandbox -->
+    <string name="sandbox_hint">Paste any SMS message to test matching…</string>
+    <string name="sandbox_shortcode_hint">Optional sender short code to ignore (e.g. 89652)</string>
+    <string name="action_paste_extract">Paste &amp; Extract</string>
+    <string name="action_copy_and_notify">Copy &amp; Notify</string>
+    <string name="action_clear_input">Clear</string>
+    <string name="label_keyword_gate">Keyword Gate</string>
+    <string name="label_matched_rule">Matched Rule</string>
+    <string name="label_safety_check">Safety Check</string>
+    <string name="sample_ohid">OHID</string>
+    <string name="sample_cashapp">Cash App</string>
+    <string name="sample_standard">6-Digit</string>
+    <string name="sample_blocked">No OTP</string>
+
+    <!-- History -->
+    <string name="action_clear_history">Clear History</string>
+    <string name="history_empty_title">No extracted codes yet</string>
+    <string name="history_empty_desc">Share an SMS to OTP Liaison or run Copy &amp; Notify in the sandbox. Everything stays strictly on-device.</string>
+    <string name="history_limit_caption">Last 10 · Strictly local on-device</string>
+    <string name="cd_copy_otp">Copy OTP code</string>
+    <string name="cd_clear_input">Clear message input</string>
+    <string name="cd_dismiss_banner">Dismiss confirmation banner</string>
+    <string name="cd_status_icon">Status indicator</string>
+</resources>
